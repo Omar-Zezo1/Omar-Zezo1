@@ -47,5 +47,5 @@ I'm a final-year Computer Engineering student at **Abdullah Gül University** in
 ### Reach me
 
 - Email: **omarahmedabdulaziz@gmail.com**
-- LinkedIn: [omar-farag](https://www.linkedin.com/in/omar-farag-a7b060323/)
+- LinkedIn: [Omar Farag](https://www.linkedin.com/in/omar-farag-a7b060323/)
 - Location: Kayseri, Türkiye
