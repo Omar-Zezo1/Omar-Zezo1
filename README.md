@@ -1,17 +1,17 @@
-# Hi, I'm Omar Farag 👋
+# Hi, I'm Omar Farag 
 
 ### Computer Engineering Student (Graduating July 2027) · Full-Stack · Computer Vision · Embedded AI
 
 I'm a final-year Computer Engineering student at **Abdullah Gül University** in Kayseri, Türkiye. I like building things end to end — from the user interface and backend down to the hardware — and measuring whether they actually work.
 
-- 🔭 Built **Gesture Lock**: a two-factor contactless door lock combining face recognition (OpenCV YuNet + SFace), hand-gesture recognition (MediaPipe) and an Arduino actuator stage over UART.
-- 🤖 Wrote a 50-paper survey on **deploying deep learning for real-time NPC behavior on console hardware** — pruning, quantization, efficient architectures, ONNX / TensorRT.
-- 📱 Built **Cardify**, a Flutter app for reading NFC cards and emulating them with Host Card Emulation (HCE), during a mobile internship at Suffatech.
-- 🎓 Graduating **July 2027** — looking for a software engineering internship or graduate role.
+- Built **Gesture Lock**: a two-factor contactless door lock combining face recognition (OpenCV YuNet + SFace), hand-gesture recognition (MediaPipe) and an Arduino actuator stage over UART.
+- Wrote a 50-paper survey on **deploying deep learning for real-time NPC behavior on console hardware** — pruning, quantization, efficient architectures, ONNX / TensorRT.
+- Built **Cardify**, a Flutter app for reading NFC cards and emulating them with Host Card Emulation (HCE), during a mobile internship at Suffatech.
+- Graduating **July 2027** — looking for a software engineering internship or graduate role.
 
 ---
 
-### 🛠️ What I work with
+### What I work with
 
 | Area | Tools |
 |---|---|
@@ -23,7 +23,7 @@ I'm a final-year Computer Engineering student at **Abdullah Gül University** in
 
 ---
 
-### 📌 Featured projects
+### Featured projects
 
 | Project | What it is | Stack |
 |---|---|---|
@@ -31,7 +31,7 @@ I'm a final-year Computer Engineering student at **Abdullah Gül University** in
 | [Interactive Portfolio](https://omar-farag-portfolio-sigma.vercel.app) ([code](https://github.com/Omar-Zezo1/omar-farag-portfolio)) | Live Next.js portfolio with a CV-grounded AI chatbot and an HTML5 Canvas minigame | Next.js · TypeScript · Tailwind |
 | [Card_Emulator](https://github.com/Omar-Zezo1/Card_Emulator) | Flutter app that reads NFC cards and emulates them via Host Card Emulation | Flutter · Kotlin · NFC/HCE |
 
-### 🗂️ More repositories
+### More repositories
 
 - [heart-failure-prediction](https://github.com/Omar-Zezo1/heart-failure-prediction) — Decision Tree / Random Forest / Logistic Regression with a target-leakage analysis (F1 0.973 at admission)
 - [mnist-cnn-vs-resnet50](https://github.com/Omar-Zezo1/mnist-cnn-vs-resnet50) — 98.96% custom CNN vs ResNet50 transfer learning: accuracy, latency, size, training time
@@ -44,7 +44,7 @@ I'm a final-year Computer Engineering student at **Abdullah Gül University** in
 
 ---
 
-### 📫 Reach me
+### Reach me
 
 - Email: **omarahmedabdulaziz@gmail.com**
 - LinkedIn: [omar-farag-a7b060323](https://www.linkedin.com/in/omar-farag-a7b060323/)
