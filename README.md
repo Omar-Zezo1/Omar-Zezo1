@@ -28,7 +28,7 @@ I'm a final-year Computer Engineering student at **Abdullah Gül University** in
 | Project | What it is | Stack |
 |---|---|---|
 | [Gesture Lock](https://github.com/Omar-Zezo1/gesture-lock) | Two-factor air-pass door lock: face recognition + 5-gesture secret, 92 ms median response, 96% TPR at 1.5% FAR | Python · OpenCV · MediaPipe · Arduino |
-| [Interactive Portfolio](https://github.com/Omar-Zezo1/omar-farag-portfolio) | Next.js portfolio with a CV-grounded AI chatbot and an HTML5 Canvas minigame | Next.js · TypeScript · Tailwind |
+| [Interactive Portfolio](https://omar-farag-portfolio-sigma.vercel.app) ([code](https://github.com/Omar-Zezo1/omar-farag-portfolio)) | Live Next.js portfolio with a CV-grounded AI chatbot and an HTML5 Canvas minigame | Next.js · TypeScript · Tailwind |
 | [Card_Emulator](https://github.com/Omar-Zezo1/Card_Emulator) | Flutter app that reads NFC cards and emulates them via Host Card Emulation | Flutter · Kotlin · NFC/HCE |
 
 ### 🗂️ More repositories
